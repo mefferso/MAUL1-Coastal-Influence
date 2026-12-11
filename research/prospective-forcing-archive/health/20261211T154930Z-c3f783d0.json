@@ -1,0 +1,603 @@
+{
+  "completed_at": "2026-12-11T15:49:36Z",
+  "critical_failures": [
+    "NOAA CO-OPS 8761927 water_level"
+  ],
+  "receipt_file": "research/prospective-forcing-archive/receipts/20261211.jsonl",
+  "records_added": 1557,
+  "records_seen": 5125,
+  "run_id": "20261211T154930Z-c3f783d0",
+  "schema_version": "forcing-run-1",
+  "shadow_failures": [],
+  "sources": [
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 8,
+      "critical": false,
+      "freshness_limit_seconds": 7200,
+      "newest_valid_age_seconds": 3390,
+      "provider_item_count": 2,
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:30Z",
+      "source": "NOAA AWC METAR KNEW",
+      "status": "success",
+      "url": "https://aviationweather.gov/api/data/metar?ids=KNEW&format=json&hours=2",
+      "valid_time_max": "2026-12-11T14:53:00Z"
+    },
+    {
+      "attempts": 1,
+      "count": 652,
+      "critical": true,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 450,
+      "provider_item_count": 163,
+      "qc_flag_counts": {},
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:30 GMT",
+          "path": "raw/69afb4302cea15d47c0ba192eb9ef810d707980782ab30e35acb4e9b870276dd.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:30Z",
+          "sha256": "69afb4302cea15d47c0ba192eb9ef810d707980782ab30e35acb4e9b870276dd",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=wind&station=8761927&units=english&time_zone=gmt&format=json&begin_date=20261210+23%3A30&end_date=20261211+15%3A49"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:30Z",
+      "source": "NOAA CO-OPS 8761927 wind",
+      "status": "success",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=wind&station=8761927&units=english&time_zone=gmt&format=json&begin_date=20261210+23%3A30&end_date=20261211+15%3A49",
+      "valid_time_max": "2026-12-11T15:42:00Z",
+      "valid_time_min": "2026-12-10T23:30:00Z",
+      "window_begin": "20261210 23:30",
+      "window_end": "20261211 15:49"
+    },
+    {
+      "attempts": 1,
+      "count": 3611,
+      "critical": true,
+      "invalid_or_unmapped_item_count": 1,
+      "newest_valid_age_seconds": 451,
+      "provider_item_count": 3612,
+      "qc_flag_counts": {
+        "provider_flag:1": 2081
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:30 GMT",
+          "path": "raw/2a8daa382d9a093234eae944fd9a365721dc995bdce7562566f682f1e58b0e41.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:31Z",
+          "sha256": "2a8daa382d9a093234eae944fd9a365721dc995bdce7562566f682f1e58b0e41",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&station=8761927&units=english&time_zone=gmt&format=json&begin_date=20261126+14%3A36&end_date=20261211+15%3A49&datum=MLLW"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:31Z",
+      "source": "NOAA CO-OPS 8761927 water_level",
+      "status": "partial",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=water_level&station=8761927&units=english&time_zone=gmt&format=json&begin_date=20261126+14%3A36&end_date=20261211+15%3A49&datum=MLLW",
+      "valid_time_max": "2026-12-11T15:42:00Z",
+      "valid_time_min": "2026-11-26T14:36:00Z",
+      "window_begin": "20261126 14:36",
+      "window_end": "20261211 15:49"
+    },
+    {
+      "attempts": 1,
+      "count": 6,
+      "critical": true,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": null,
+      "provider_item_count": 6,
+      "qc_flag_counts": {},
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:31 GMT",
+          "path": "raw/8ad53698fb9f1ae57fcf0883c4dbb584ed32f072dffdaf00cdcf497a853a7901.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:31Z",
+          "sha256": "8ad53698fb9f1ae57fcf0883c4dbb584ed32f072dffdaf00cdcf497a853a7901",
+          "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&station=8761927&units=english&time_zone=gmt&format=json&date=latest&datum=MLLW"
+        }
+      ],
+      "request_window": "latest",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:31Z",
+      "source": "NOAA CO-OPS 8761927 predictions",
+      "status": "success",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&station=8761927&units=english&time_zone=gmt&format=json&date=latest&datum=MLLW",
+      "valid_time_max": "2026-12-11T15:48:00Z",
+      "valid_time_min": "2026-12-11T15:18:00Z",
+      "window_begin": null,
+      "window_end": null
+    },
+    {
+      "attempts": 1,
+      "category": "core",
+      "count": 65,
+      "critical": true,
+      "hydrologic_role": null,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2071,
+      "parameters_returned": [
+        "00060"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:31 GMT",
+          "path": "raw/a7dce7b359859812102a9c1aa0d4388d18e31fc89fde69f54378cd0f5437ea6f.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:31Z",
+          "sha256": "a7dce7b359859812102a9c1aa0d4388d18e31fc89fde69f54378cd0f5437ea6f",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378500&parameter_code=00060&limit=10000&f=json&time=2026-12-10T23%3A15%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:31Z",
+      "source": "USGS DENL1 USGS-07378500 parameter 00060",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378500&parameter_code=00060&limit=10000&f=json&time=2026-12-10T23%3A15%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:15:00Z",
+      "valid_time_min": "2026-12-10T23:15:00Z",
+      "window_begin": "2026-12-10T23:15:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "core",
+      "count": 65,
+      "critical": true,
+      "hydrologic_role": null,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2071,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:31 GMT",
+          "path": "raw/aa35d0297cb46c228370da5a9f4aa66d215d7ee1b06abef84d6ce0abb32a0fc6.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:31Z",
+          "sha256": "aa35d0297cb46c228370da5a9f4aa66d215d7ee1b06abef84d6ce0abb32a0fc6",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378500&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A15%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:31Z",
+      "source": "USGS DENL1 USGS-07378500 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378500&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A15%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:15:00Z",
+      "valid_time_min": "2026-12-10T23:15:00Z",
+      "window_begin": "2026-12-10T23:15:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "core",
+      "count": 65,
+      "critical": true,
+      "hydrologic_role": null,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2972,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:32 GMT",
+          "path": "raw/e28ff3da70578c0f7f677cbd224cfb2680ecdb3b2ec04c8006dbb0a45ddc635c.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:32Z",
+          "sha256": "e28ff3da70578c0f7f677cbd224cfb2680ecdb3b2ec04c8006dbb0a45ddc635c",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-301200090072400&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:32Z",
+      "source": "USGS MDLL1 USGS-301200090072400 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-301200090072400&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "core",
+      "count": 65,
+      "critical": true,
+      "hydrologic_role": null,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2972,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:32 GMT",
+          "path": "raw/5e311250935076b5e1790fa5ea4c7e592632f04e4bb02d3f3c72a38878d94eda.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:32Z",
+          "sha256": "5e311250935076b5e1790fa5ea4c7e592632f04e4bb02d3f3c72a38878d94eda",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07380215&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:32Z",
+      "source": "USGS MAUL1 USGS-07380215 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07380215&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "core",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": null,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2972,
+      "parameters_returned": [
+        "63160"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:32 GMT",
+          "path": "raw/ad0f7a20f3636d8664eb16aba0741bab2c19d157565e18f80b02e355d5ee6e44.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:32Z",
+          "sha256": "ad0f7a20f3636d8664eb16aba0741bab2c19d157565e18f80b02e355d5ee6e44",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07380215&parameter_code=63160&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:32Z",
+      "source": "USGS MAUL1 USGS-07380215 parameter 63160",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07380215&parameter_code=63160&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 68,
+      "critical": false,
+      "hydrologic_role": null,
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 1173,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 68,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 68
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:33 GMT",
+          "path": "raw/d8da1505b22e8a09a93dec356fa6704c8ef1e969e85d23f483487067d66d7467.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:33Z",
+          "sha256": "d8da1505b22e8a09a93dec356fa6704c8ef1e969e85d23f483487067d66d7467",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-073802302&parameter_code=00065&limit=10000&f=json&time=2026-12-10T22%3A45%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:33Z",
+      "source": "USGS MCHL1-USGS USGS-073802302 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-073802302&parameter_code=00065&limit=10000&f=json&time=2026-12-10T22%3A45%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:30:00Z",
+      "valid_time_min": "2026-12-10T22:45:00Z",
+      "window_begin": "2026-12-10T22:45:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "point precipitation near the MAUL1 lower-basin outlet",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2973,
+      "parameters_returned": [
+        "00045"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:33 GMT",
+          "path": "raw/acd7ec0940116336a711f0dd0f754adaabc8a4348a199652f3ceea22f224706e.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:33Z",
+          "sha256": "acd7ec0940116336a711f0dd0f754adaabc8a4348a199652f3ceea22f224706e",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-301828090363100&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:33Z",
+      "source": "USGS USGS-301828090363100 USGS-301828090363100 parameter 00045",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-301828090363100&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "urban tributary stage and temporary point precipitation",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2974,
+      "parameters_returned": [
+        "00045"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:34 GMT",
+          "path": "raw/aa0249d4636e55808f10ecf436f70d3be15eece751f93c18965e7ef90ade11fb.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:34Z",
+          "sha256": "aa0249d4636e55808f10ecf436f70d3be15eece751f93c18965e7ef90ade11fb",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07379960&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:34Z",
+      "source": "USGS USGS-07379960 USGS-07379960 parameter 00045",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07379960&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "urban tributary stage and temporary point precipitation",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2974,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:34 GMT",
+          "path": "raw/436795c417051f2804b840dd00933cf73e1ed4aad100afb63fa2e31efca6e48f.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:34Z",
+          "sha256": "436795c417051f2804b840dd00933cf73e1ed4aad100afb63fa2e31efca6e48f",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07379960&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:34Z",
+      "source": "USGS USGS-07379960 USGS-07379960 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07379960&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "tributary stage and temporary point precipitation",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2974,
+      "parameters_returned": [
+        "00045"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:34 GMT",
+          "path": "raw/4949193a40157780334ddf148eb31430768929c37fcdaee8a3f217c50eb95212.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:34Z",
+          "sha256": "4949193a40157780334ddf148eb31430768929c37fcdaee8a3f217c50eb95212",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378810&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:34Z",
+      "source": "USGS USGS-07378810 USGS-07378810 parameter 00045",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378810&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "tributary stage and temporary point precipitation",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2975,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:35 GMT",
+          "path": "raw/1daf6685ec498351c013e82a053040e75bd718b07d8cab4a0641efe4c1c66648.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:35Z",
+          "sha256": "1daf6685ec498351c013e82a053040e75bd718b07d8cab4a0641efe4c1c66648",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378810&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:35Z",
+      "source": "USGS USGS-07378810 USGS-07378810 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378810&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "downstream boundary/backwater stage and temporary point precipitation",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2975,
+      "parameters_returned": [
+        "00045"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:35 GMT",
+          "path": "raw/df548d32b996201d89d4a244326c966e151ae2a95389adb4dbf7d1c7b90eb46b.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:35Z",
+          "sha256": "df548d32b996201d89d4a244326c966e151ae2a95389adb4dbf7d1c7b90eb46b",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378746&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:35Z",
+      "source": "USGS USGS-07378746 USGS-07378746 parameter 00045",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378746&parameter_code=00045&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    },
+    {
+      "attempts": 1,
+      "category": "shadow",
+      "count": 65,
+      "critical": false,
+      "hydrologic_role": "downstream boundary/backwater stage and temporary point precipitation",
+      "invalid_or_unmapped_item_count": 0,
+      "newest_valid_age_seconds": 2975,
+      "parameters_returned": [
+        "00065"
+      ],
+      "provider_item_count": 65,
+      "qc_flag_counts": {
+        "approval_status:Provisional": 65
+      },
+      "raw_responses": [
+        {
+          "attempts": 1,
+          "http_date": "Fri, 11 Dec 2026 15:49:35 GMT",
+          "path": "raw/bbbae9c845ba58b495e2e4762baa231d4e8f37997141578eb5b589935d139dec.json",
+          "response_code": 200,
+          "retrieved_at": "2026-12-11T15:49:35Z",
+          "sha256": "bbbae9c845ba58b495e2e4762baa231d4e8f37997141578eb5b589935d139dec",
+          "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378746&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z"
+        }
+      ],
+      "request_window": "history",
+      "response_code": 200,
+      "retrieved_at": "2026-12-11T15:49:35Z",
+      "source": "USGS USGS-07378746 USGS-07378746 parameter 00065",
+      "status": "success",
+      "url": "https://api.waterdata.usgs.gov/ogcapi/v0/collections/continuous/items?monitoring_location_id=USGS-07378746&parameter_code=00065&limit=10000&f=json&time=2026-12-10T23%3A00%3A00Z%2F2026-12-11T15%3A49%3A30Z",
+      "valid_time_max": "2026-12-11T15:00:00Z",
+      "valid_time_min": "2026-12-10T23:00:00Z",
+      "window_begin": "2026-12-10T23:00:00Z",
+      "window_end": "2026-12-11T15:49:30Z"
+    }
+  ],
+  "started_at": "2026-12-11T15:49:30Z"
+}
