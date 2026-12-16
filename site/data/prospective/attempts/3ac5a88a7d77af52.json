@@ -1,0 +1,218 @@
+{
+  "issuance_id": "3ac5a88a7d77af52",
+  "actual_issue_time_utc": "2026-12-16T01:13:04Z",
+  "sources": [
+    {
+      "station": "MAUL1",
+      "status": "error",
+      "retrieved_utc": "2026-12-16T01:11:33Z",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=07380215&parameterCd=00065%2C63160&period=P4D&siteStatus=all",
+      "error": "IncompleteRead(48602 bytes read)"
+    },
+    {
+      "station": "DENL1",
+      "status": "retrieved",
+      "retrieved_utc": "2026-12-16T01:12:24Z",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=07378500&parameterCd=00060%2C00065&period=P4D&siteStatus=all",
+      "response_sha256": "94cc6001de2d3613440c6888a8c643710326fddf1839290ef36661807e430d5e",
+      "server_date": "Wed, 16 Dec 2026 01:12:21 GMT"
+    },
+    {
+      "station": "MDLL1",
+      "status": "error",
+      "retrieved_utc": "2026-12-16T01:12:24Z",
+      "url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=301200090072400&parameterCd=00065&period=P4D&siteStatus=all",
+      "error": "IncompleteRead(9095 bytes read)"
+    },
+    {
+      "station": "NWCL1",
+      "product": "water_level",
+      "status": "retrieved",
+      "retrieved_utc": "2026-12-16T01:13:03Z",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8761927&begin_date=20261212&end_date=20261216&time_zone=gmt&units=english&format=json&application=MAUL1-research&product=water_level&datum=MLLW&interval=h",
+      "response_sha256": "8c261954adad774f8f9fed78c94e8e6835518d62a532987b961f6680acce0a1b",
+      "server_date": "Wed, 16 Dec 2026 01:13:03 GMT"
+    },
+    {
+      "station": "NWCL1",
+      "product": "predictions",
+      "status": "retrieved",
+      "retrieved_utc": "2026-12-16T01:13:03Z",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8761927&begin_date=20261212&end_date=20261216&time_zone=gmt&units=english&format=json&application=MAUL1-research&product=predictions&datum=MLLW&interval=h",
+      "response_sha256": "d7661e2431d99f5c76e43d3a7f7fa39fd039a4656f5aa54b9eb1b65517b58b2e",
+      "server_date": "Wed, 16 Dec 2026 01:13:03 GMT"
+    },
+    {
+      "station": "NWCL1",
+      "product": "wind",
+      "status": "retrieved",
+      "retrieved_utc": "2026-12-16T01:13:04Z",
+      "url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8761927&begin_date=20261212&end_date=20261216&time_zone=gmt&units=english&format=json&application=MAUL1-research&product=wind",
+      "response_sha256": "5644fc16aa45656a533bdc2c5687ff8300a8379a4c324706747f58d0ad044270",
+      "server_date": "Wed, 16 Dec 2026 01:13:03 GMT"
+    },
+    {
+      "station": "MCHL1",
+      "status": "retrieved_unverified",
+      "forecast_eligible": false,
+      "observation_count": 382,
+      "retrieved_utc": "2026-12-16T01:13:04Z",
+      "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/hads.py?stations=MCHL1&sts=2026-12-12T01%3A11Z&ets=2026-12-16T01%3A11Z&what=txt&delim=comma",
+      "response_sha256": "c09d64fe9d23e83fd37bc42cfeea121894493042c54092d736adc2a57a828d59",
+      "server_date": "Wed, 16 Dec 2026 01:13:04 GMT",
+      "datum": "HADS native gage height (unverified)",
+      "qc": "unverified",
+      "coverage": {
+        "earliest_valid_utc": "2026-12-12T01:15:00Z",
+        "latest_valid_utc": "2026-12-16T00:30:00Z",
+        "observation_span_hours": 95.25,
+        "latest_age_minutes": 43.07,
+        "maximum_gap_minutes": 15.0,
+        "valid_timestamp_count": 382
+      }
+    }
+  ],
+  "availability": {
+    "MAUL1_00065": {
+      "status": "missing_or_stale",
+      "observation": null,
+      "model_feature_available": false
+    },
+    "MAUL1_63160": {
+      "status": "missing",
+      "observation": null,
+      "maximum_age_hours": 2
+    },
+    "NWCL1": {
+      "status": "eligible",
+      "observation": {
+        "station": "NWCL1",
+        "source": "NOAA CO-OPS 8761927",
+        "parameter": "water_level",
+        "value": 0.577,
+        "units": "ft",
+        "datum": "MLLW",
+        "valid_time_utc": "2026-12-16T00:42:00Z",
+        "retrieved_utc": "2026-12-16T01:13:03Z",
+        "original_source_time": "2026-12-16T00:42:00Z",
+        "qc": "0,0,0,0",
+        "provenance_url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8761927&begin_date=20261212&end_date=20261216&time_zone=gmt&units=english&format=json&application=MAUL1-research&product=water_level&datum=MLLW&interval=h",
+        "response_sha256": "8c261954adad774f8f9fed78c94e8e6835518d62a532987b961f6680acce0a1b",
+        "age_seconds_at_retrieval": 1863.0,
+        "eligible_completed_hour": true
+      },
+      "maximum_age_hours": 3,
+      "age_hours": 0.5177777777777778
+    },
+    "DENL1": {
+      "status": "eligible",
+      "observation": {
+        "station": "DENL1",
+        "source": "USGS NWIS IV",
+        "parameter": "discharge",
+        "value": 523.0,
+        "units": "cfs",
+        "datum": "native",
+        "valid_time_utc": "2026-12-16T00:15:00Z",
+        "retrieved_utc": "2026-12-16T01:12:24Z",
+        "original_source_time": "2026-12-16T00:15:00Z",
+        "qc": [
+          "P"
+        ],
+        "provenance_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=07378500&parameterCd=00060%2C00065&period=P4D&siteStatus=all",
+        "response_sha256": "94cc6001de2d3613440c6888a8c643710326fddf1839290ef36661807e430d5e",
+        "age_seconds_at_retrieval": 3444.0,
+        "eligible_completed_hour": true
+      },
+      "maximum_age_hours": 3,
+      "age_hours": 0.9677777777777777
+    },
+    "MDLL1": {
+      "status": "missing",
+      "observation": null,
+      "maximum_age_hours": 3
+    },
+    "MCHL1": {
+      "status": "missing",
+      "observation": null,
+      "maximum_age_hours": 3
+    }
+  },
+  "feature_diagnostics": {
+    "model_anchor_utc": "2026-12-16T01:00:00Z",
+    "expected_latest_bin_utc": "2026-12-16T00:00:00Z",
+    "stations": {
+      "MAUL1": {
+        "expected_bin_present": false,
+        "latest_eligible_bin_utc": null,
+        "lag_from_expected_hours": null
+      },
+      "NWCL1": {
+        "expected_bin_present": true,
+        "latest_eligible_bin_utc": "2026-12-16T00:00:00Z",
+        "lag_from_expected_hours": 0.0
+      },
+      "NWCL1_residual": {
+        "expected_bin_present": true,
+        "latest_eligible_bin_utc": "2026-12-16T00:00:00Z",
+        "lag_from_expected_hours": 0.0
+      },
+      "NWCL1_wind_u": {
+        "expected_bin_present": true,
+        "latest_eligible_bin_utc": "2026-12-16T00:00:00Z",
+        "lag_from_expected_hours": 0.0
+      },
+      "NWCL1_wind_v": {
+        "expected_bin_present": true,
+        "latest_eligible_bin_utc": "2026-12-16T00:00:00Z",
+        "lag_from_expected_hours": 0.0
+      },
+      "MDLL1": {
+        "expected_bin_present": false,
+        "latest_eligible_bin_utc": null,
+        "lag_from_expected_hours": null
+      },
+      "DENL1": {
+        "expected_bin_present": true,
+        "latest_eligible_bin_utc": "2026-12-16T00:00:00Z",
+        "lag_from_expected_hours": 0.0
+      }
+    },
+    "missing_features": {
+      "coastal": [
+        "mdll1_stage_change_24h_ft",
+        "mdll1_stage_change_6h_ft",
+        "mdll1_stage_change_72h_ft"
+      ],
+      "river": [
+        "mchl1_stage_change_24h_native_ft",
+        "mchl1_stage_change_6h_native_ft",
+        "mchl1_stage_change_72h_native_ft"
+      ],
+      "target": [
+        "maul1_change_12h_ft",
+        "maul1_change_1h_ft",
+        "maul1_change_24h_ft",
+        "maul1_change_3h_ft",
+        "maul1_change_6h_ft",
+        "maul1_change_72h_ft",
+        "maul1_sd_24h_ft",
+        "maul1_slope_6h_ft_per_h",
+        "maul1_stage_native_ft"
+      ]
+    },
+    "mchl1_shadow": {
+      "forecast_eligible": false,
+      "candidate_observation_count": 382,
+      "latest_completed_bin_present": true,
+      "latest_completed_bin_utc": "2026-12-16T00:00:00Z",
+      "features": {
+        "mchl1_stage_change_6h_native_ft": -0.2958333333333333,
+        "mchl1_stage_change_24h_native_ft": -1.123333333333333,
+        "mchl1_stage_change_72h_native_ft": 0.5266666666666667
+      },
+      "note": "Shadow-only native-stage changes, no source QC approval or model inference"
+    }
+  },
+  "mode": "authentic"
+}
