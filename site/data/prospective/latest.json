@@ -1,16 +1,16 @@
 {
   "schema": "phase6.forecast.v2",
-  "issuance_id": "51a8ba5cc1564c26",
+  "issuance_id": "f83012c1f251c474",
   "mode": "authentic",
-  "nominal_issue_time_utc": "2026-12-25T02:17:00Z",
-  "actual_issue_time_utc": "2026-12-25T03:07:40Z",
-  "model_anchor_time_utc": "2026-12-25T03:00:00Z",
-  "feature_anchor_time_utc": "2026-12-25T03:00:00Z",
+  "nominal_issue_time_utc": "2026-12-25T10:17:00Z",
+  "actual_issue_time_utc": "2026-12-25T10:31:55Z",
+  "model_anchor_time_utc": "2026-12-25T10:00:00Z",
+  "feature_anchor_time_utc": "2026-12-25T10:00:00Z",
   "valid_time_basis": "feature_anchor_plus_horizon",
   "latest_maul1_native_stage_ft": null,
   "forecasts": {
     "12": {
-      "effective_lead_hours": 11.872222,
+      "effective_lead_hours": 11.468056,
       "models": {
         "persistence": {
           "reason": "MAUL1 00065 missing or older than 2 hours",
@@ -33,10 +33,10 @@
           "status": "abstained"
         }
       },
-      "valid_time_utc": "2026-12-25T15:00:00Z"
+      "valid_time_utc": "2026-12-25T22:00:00Z"
     },
     "24": {
-      "effective_lead_hours": 23.872222,
+      "effective_lead_hours": 23.468056,
       "models": {
         "persistence": {
           "reason": "MAUL1 00065 missing or older than 2 hours",
@@ -59,10 +59,10 @@
           "status": "abstained"
         }
       },
-      "valid_time_utc": "2026-12-26T03:00:00Z"
+      "valid_time_utc": "2026-12-26T10:00:00Z"
     },
     "6": {
-      "effective_lead_hours": 5.872222,
+      "effective_lead_hours": 5.468056,
       "models": {
         "persistence": {
           "reason": "MAUL1 00065 missing or older than 2 hours",
@@ -85,22 +85,22 @@
           "status": "abstained"
         }
       },
-      "valid_time_utc": "2026-12-25T09:00:00Z"
+      "valid_time_utc": "2026-12-25T16:00:00Z"
     }
   },
   "snapshot": {
     "availability": {
       "DENL1": {
         "status": "eligible",
-        "age_hours": 0.8777777777777778
+        "age_hours": 1.2819444444444446
       },
       "MAUL1_00065": {
         "status": "stale",
-        "age_hours": 11.127777777777778
+        "age_hours": 18.531944444444445
       },
       "MAUL1_63160": {
         "status": "stale",
-        "age_hours": 11.127777777777778
+        "age_hours": 18.531944444444445
       },
       "MCHL1": {
         "status": "missing",
@@ -108,25 +108,25 @@
       },
       "MDLL1": {
         "status": "eligible",
-        "age_hours": 1.1277777777777778
+        "age_hours": 1.5319444444444446
       },
       "NWCL1": {
         "status": "eligible",
-        "age_hours": 0.3277777777777778
+        "age_hours": 1.1319444444444444
       }
     },
     "feature_diagnostics": {
-      "expected_latest_bin_utc": "2026-12-25T02:00:00Z",
+      "expected_latest_bin_utc": "2026-12-25T09:00:00Z",
       "mchl1_shadow": {
-        "candidate_observation_count": 382,
+        "candidate_observation_count": 380,
         "features": {
-          "mchl1_stage_change_24h_native_ft": -0.9066666666666666,
-          "mchl1_stage_change_6h_native_ft": -0.32416666666666666,
-          "mchl1_stage_change_72h_native_ft": -0.2416666666666667
+          "mchl1_stage_change_24h_native_ft": -0.8483333333333334,
+          "mchl1_stage_change_6h_native_ft": -0.09833333333333333,
+          "mchl1_stage_change_72h_native_ft": -0.6633333333333333
         },
         "forecast_eligible": false,
         "latest_completed_bin_present": true,
-        "latest_completed_bin_utc": "2026-12-25T02:00:00Z",
+        "latest_completed_bin_utc": "2026-12-25T09:00:00Z",
         "note": "Shadow-only native-stage changes, no source QC approval or model inference"
       },
       "missing_features": {
@@ -148,45 +148,45 @@
           "maul1_stage_native_ft"
         ]
       },
-      "model_anchor_utc": "2026-12-25T03:00:00Z",
+      "model_anchor_utc": "2026-12-25T10:00:00Z",
       "stations": {
         "DENL1": {
           "expected_bin_present": true,
           "lag_from_expected_hours": 0.0,
-          "latest_eligible_bin_utc": "2026-12-25T02:00:00Z"
+          "latest_eligible_bin_utc": "2026-12-25T09:00:00Z"
         },
         "MAUL1": {
           "expected_bin_present": false,
-          "lag_from_expected_hours": 10.0,
+          "lag_from_expected_hours": 17.0,
           "latest_eligible_bin_utc": "2026-12-24T16:00:00Z"
         },
         "MDLL1": {
           "expected_bin_present": true,
           "lag_from_expected_hours": 0.0,
-          "latest_eligible_bin_utc": "2026-12-25T02:00:00Z"
+          "latest_eligible_bin_utc": "2026-12-25T09:00:00Z"
         },
         "NWCL1": {
           "expected_bin_present": true,
           "lag_from_expected_hours": 0.0,
-          "latest_eligible_bin_utc": "2026-12-25T02:00:00Z"
+          "latest_eligible_bin_utc": "2026-12-25T09:00:00Z"
         },
         "NWCL1_residual": {
           "expected_bin_present": true,
           "lag_from_expected_hours": 0.0,
-          "latest_eligible_bin_utc": "2026-12-25T02:00:00Z"
+          "latest_eligible_bin_utc": "2026-12-25T09:00:00Z"
         },
         "NWCL1_wind_u": {
           "expected_bin_present": true,
           "lag_from_expected_hours": 0.0,
-          "latest_eligible_bin_utc": "2026-12-25T02:00:00Z"
+          "latest_eligible_bin_utc": "2026-12-25T09:00:00Z"
         },
         "NWCL1_wind_v": {
           "expected_bin_present": true,
           "lag_from_expected_hours": 0.0,
-          "latest_eligible_bin_utc": "2026-12-25T02:00:00Z"
+          "latest_eligible_bin_utc": "2026-12-25T09:00:00Z"
         }
       }
     }
   },
-  "run_id": "51714305276-1"
+  "run_id": "51770850448-1"
 }
