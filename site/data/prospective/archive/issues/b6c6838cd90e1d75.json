@@ -1,0 +1,346 @@
+{
+  "actual_issue_time_utc": "2026-12-26T03:01:21Z",
+  "feature_anchor_time_utc": "2026-12-26T03:00:00Z",
+  "forecast_snapshot_sha256": "d07a7c78d4bc6bd4266604ae8abe8c2d216d283f411c4b088a49f2bc8fe17f55",
+  "forecasts": {
+    "12": {
+      "effective_lead_hours": 11.9775,
+      "models": {
+        "persistence": {
+          "reason": "MAUL1 00065 missing or older than 2 hours",
+          "status": "abstained"
+        },
+        "phase5a_coastal": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5a_maul1_only": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5b_coastal_tidal": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5b_full_multivariable": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        }
+      },
+      "valid_time_utc": "2026-12-26T15:00:00Z"
+    },
+    "24": {
+      "effective_lead_hours": 23.9775,
+      "models": {
+        "persistence": {
+          "reason": "MAUL1 00065 missing or older than 2 hours",
+          "status": "abstained"
+        },
+        "phase5a_coastal": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5a_maul1_only": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5b_coastal_tidal": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5b_full_multivariable": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        }
+      },
+      "valid_time_utc": "2026-12-27T03:00:00Z"
+    },
+    "6": {
+      "effective_lead_hours": 5.9775,
+      "models": {
+        "persistence": {
+          "reason": "MAUL1 00065 missing or older than 2 hours",
+          "status": "abstained"
+        },
+        "phase5a_coastal": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5a_maul1_only": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5b_coastal_tidal": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        },
+        "phase5b_full_multivariable": {
+          "reason": "eligible recent MAUL1 native stage unavailable",
+          "status": "abstained"
+        }
+      },
+      "valid_time_utc": "2026-12-26T09:00:00Z"
+    }
+  },
+  "issuance_id": "b6c6838cd90e1d75",
+  "latest_maul1_native_stage_ft": null,
+  "mode": "authentic",
+  "model_anchor_time_utc": "2026-12-26T03:00:00Z",
+  "nominal_issue_time_utc": "2026-12-26T02:17:00Z",
+  "run_id": "51887327620-1",
+  "schema": "phase6.forecast.v2",
+  "snapshot": {
+    "availability": {
+      "DENL1": {
+        "age_hours": 0.7725,
+        "maximum_age_hours": 3,
+        "observation": {
+          "age_seconds_at_retrieval": 2761.0,
+          "datum": "native",
+          "eligible_completed_hour": true,
+          "original_source_time": "2026-12-26T02:15:00Z",
+          "parameter": "discharge",
+          "provenance_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=07378500&parameterCd=00060%2C00065&period=P4D&siteStatus=all",
+          "qc": [
+            "P"
+          ],
+          "response_sha256": "2ff693c5ca052b9da275a6feb422192f59ed3f78fface2babd94afe78ba40086",
+          "retrieved_utc": "2026-12-26T03:01:01Z",
+          "source": "USGS NWIS IV",
+          "station": "DENL1",
+          "units": "cfs",
+          "valid_time_utc": "2026-12-26T02:15:00Z",
+          "value": 696.0
+        },
+        "status": "eligible"
+      },
+      "MAUL1_00065": {
+        "age_hours": 35.0225,
+        "model_feature_available": false,
+        "observation": {
+          "age_seconds_at_retrieval": 126049.0,
+          "datum": "gage height",
+          "eligible_completed_hour": true,
+          "original_source_time": "2026-12-24T16:00:00Z",
+          "parameter": "stage",
+          "provenance_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=07380215&parameterCd=00065%2C63160&period=P4D&siteStatus=all",
+          "qc": [
+            "P"
+          ],
+          "response_sha256": "50cf31e1485092e1538c2e0b8c79ec2704c93e29f83fd4cb469d9f8b4fb50f3d",
+          "retrieved_utc": "2026-12-26T03:00:49Z",
+          "source": "USGS NWIS IV",
+          "station": "MAUL1",
+          "units": "ft",
+          "valid_time_utc": "2026-12-24T16:00:00Z",
+          "value": 2.03
+        },
+        "status": "stale"
+      },
+      "MAUL1_63160": {
+        "age_hours": 35.0225,
+        "maximum_age_hours": 2,
+        "observation": {
+          "age_seconds_at_retrieval": 126049.0,
+          "datum": "NAVD88",
+          "eligible_completed_hour": true,
+          "original_source_time": "2026-12-24T16:00:00Z",
+          "parameter": "elevation",
+          "parameter_code": "63160",
+          "provenance_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=07380215&parameterCd=00065%2C63160&period=P4D&siteStatus=all",
+          "qc": [
+            "P"
+          ],
+          "response_sha256": "50cf31e1485092e1538c2e0b8c79ec2704c93e29f83fd4cb469d9f8b4fb50f3d",
+          "retrieved_utc": "2026-12-26T03:00:49Z",
+          "source": "USGS NWIS IV",
+          "station": "MAUL1",
+          "units": "ft",
+          "valid_time_utc": "2026-12-24T16:00:00Z",
+          "value": 0.65
+        },
+        "status": "stale"
+      },
+      "MCHL1": {
+        "maximum_age_hours": 3,
+        "observation": null,
+        "status": "missing"
+      },
+      "MDLL1": {
+        "age_hours": 2.0225,
+        "maximum_age_hours": 3,
+        "observation": {
+          "age_seconds_at_retrieval": 7280.0,
+          "datum": "gage height",
+          "eligible_completed_hour": true,
+          "original_source_time": "2026-12-26T01:00:00Z",
+          "parameter": "stage",
+          "provenance_url": "https://waterservices.usgs.gov/nwis/iv/?format=json&sites=301200090072400&parameterCd=00065&period=P4D&siteStatus=all",
+          "qc": [
+            "P"
+          ],
+          "response_sha256": "6987a11695272b59283b2ae35bddd3e5c3c4dc5580862fe707d55bbbf8bded95",
+          "retrieved_utc": "2026-12-26T03:01:20Z",
+          "source": "USGS NWIS IV",
+          "station": "MDLL1",
+          "units": "ft",
+          "valid_time_utc": "2026-12-26T01:00:00Z",
+          "value": -0.79
+        },
+        "status": "eligible"
+      },
+      "NWCL1": {
+        "age_hours": 0.1225,
+        "maximum_age_hours": 3,
+        "observation": {
+          "age_seconds_at_retrieval": 441.0,
+          "datum": "MLLW",
+          "eligible_completed_hour": true,
+          "original_source_time": "2026-12-26T02:54:00Z",
+          "parameter": "water_level",
+          "provenance_url": "https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?station=8761927&begin_date=20261222&end_date=20261226&time_zone=gmt&units=english&format=json&application=MAUL1-research&product=water_level&datum=MLLW&interval=h",
+          "qc": "0,0,0,0",
+          "response_sha256": "cd30aff7ea95c4801645987d9a86cd393785671f9c0b2ba8818049dbd3fe3775",
+          "retrieved_utc": "2026-12-26T03:01:21Z",
+          "source": "NOAA CO-OPS 8761927",
+          "station": "NWCL1",
+          "units": "ft",
+          "valid_time_utc": "2026-12-26T02:54:00Z",
+          "value": -0.617
+        },
+        "status": "eligible"
+      }
+    },
+    "feature_diagnostics": {
+      "expected_latest_bin_utc": "2026-12-26T02:00:00Z",
+      "mchl1_shadow": {
+        "candidate_observation_count": 383,
+        "features": {
+          "mchl1_stage_change_24h_native_ft": -0.3441666666666667,
+          "mchl1_stage_change_6h_native_ft": -0.18916666666666668,
+          "mchl1_stage_change_72h_native_ft": -1.0391666666666666
+        },
+        "forecast_eligible": false,
+        "latest_completed_bin_present": true,
+        "latest_completed_bin_utc": "2026-12-26T02:00:00Z",
+        "note": "Shadow-only native-stage changes, no source QC approval or model inference"
+      },
+      "missing_features": {
+        "coastal": [
+          "mdll1_stage_change_24h_ft",
+          "mdll1_stage_change_6h_ft",
+          "mdll1_stage_change_72h_ft",
+          "nwcl1_residual_change_12h_ft",
+          "nwcl1_residual_change_6h_ft"
+        ],
+        "river": [
+          "mchl1_stage_change_24h_native_ft",
+          "mchl1_stage_change_6h_native_ft",
+          "mchl1_stage_change_72h_native_ft"
+        ],
+        "target": [
+          "maul1_change_12h_ft",
+          "maul1_change_1h_ft",
+          "maul1_change_24h_ft",
+          "maul1_change_3h_ft",
+          "maul1_change_6h_ft",
+          "maul1_change_72h_ft",
+          "maul1_sd_24h_ft",
+          "maul1_slope_6h_ft_per_h",
+          "maul1_stage_native_ft"
+        ]
+      },
+      "model_anchor_utc": "2026-12-26T03:00:00Z",
+      "stations": {
+        "DENL1": {
+          "expected_bin_present": true,
+          "lag_from_expected_hours": 0.0,
+          "latest_eligible_bin_utc": "2026-12-26T02:00:00Z"
+        },
+        "MAUL1": {
+          "expected_bin_present": false,
+          "lag_from_expected_hours": 34.0,
+          "latest_eligible_bin_utc": "2026-12-24T16:00:00Z"
+        },
+        "MDLL1": {
+          "expected_bin_present": false,
+          "lag_from_expected_hours": 1.0,
+          "latest_eligible_bin_utc": "2026-12-26T01:00:00Z"
+        },
+        "NWCL1": {
+          "expected_bin_present": true,
+          "lag_from_expected_hours": 0.0,
+          "latest_eligible_bin_utc": "2026-12-26T02:00:00Z"
+        },
+        "NWCL1_residual": {
+          "expected_bin_present": true,
+          "lag_from_expected_hours": 0.0,
+          "latest_eligible_bin_utc": "2026-12-26T02:00:00Z"
+        },
+        "NWCL1_wind_u": {
+          "expected_bin_present": true,
+          "lag_from_expected_hours": 0.0,
+          "latest_eligible_bin_utc": "2026-12-26T02:00:00Z"
+        },
+        "NWCL1_wind_v": {
+          "expected_bin_present": true,
+          "lag_from_expected_hours": 0.0,
+          "latest_eligible_bin_utc": "2026-12-26T02:00:00Z"
+        }
+      }
+    },
+    "features": {
+      "denl1_log_change_12h": -0.0976551522181266,
+      "denl1_log_change_24h": -0.30941338130721086,
+      "denl1_log_change_6h": -0.026894756200121606,
+      "denl1_log_change_72h": 0.5361311692594004,
+      "denl1_log_discharge": 6.546785410760524,
+      "denl1_stage_change_24h_ft": -0.7300000000000004,
+      "denl1_stage_change_6h_ft": -0.054999999999999716,
+      "diurnal_cos": 0.7029293350117212,
+      "diurnal_sin": 0.7112596923627681,
+      "maul1_change_12h_ft": null,
+      "maul1_change_1h_ft": null,
+      "maul1_change_24h_ft": null,
+      "maul1_change_3h_ft": null,
+      "maul1_change_6h_ft": null,
+      "maul1_change_72h_ft": null,
+      "maul1_sd_24h_ft": null,
+      "maul1_slope_6h_ft_per_h": null,
+      "maul1_stage_native_ft": null,
+      "mchl1_stage_change_24h_native_ft": null,
+      "mchl1_stage_change_6h_native_ft": null,
+      "mchl1_stage_change_72h_native_ft": null,
+      "mdll1_stage_change_24h_ft": null,
+      "mdll1_stage_change_6h_ft": null,
+      "mdll1_stage_change_72h_ft": null,
+      "nwcl1_residual_change_12h_ft": null,
+      "nwcl1_residual_change_24h_ft": -0.8106666666666666,
+      "nwcl1_residual_change_6h_ft": null,
+      "nwcl1_residual_mllw_ft": -0.1796666666666667,
+      "nwcl1_wind_directional_persistence_6h": 0.6486120525486855,
+      "nwcl1_wind_u_knots": -1.8539465035181635,
+      "nwcl1_wind_u_mean_24h_knots": 0.4890582226182332,
+      "nwcl1_wind_u_mean_6h_knots": -1.75483740168315,
+      "nwcl1_wind_v_knots": 2.5144679160919337,
+      "nwcl1_wind_v_mean_24h_knots": -2.9187391900249278,
+      "nwcl1_wind_v_mean_6h_knots": 0.7613810899908567,
+      "phase4_coastal_present": 0.0,
+      "phase4_coastal_unknown": 0.0,
+      "phase4_river_present": 0.0,
+      "phase4_river_unknown": 0.0,
+      "semidiurnal_cos": -0.8058833556539602,
+      "semidiurnal_sin": -0.5920743340830715,
+      "spring_neap_cos": -0.7032409268028186,
+      "spring_neap_sin": -0.7109516149988779
+    },
+    "maul1_stage_native_ft": null,
+    "model_artifact_sha256": "c98d96c83e80110aa03165929f6eb4355bae5a38e590e8599a79f63ae0652a72",
+    "source_snapshot_ref": {
+      "encoding": "gzip+json",
+      "path": "../snapshots/767e4ff84ac2d64213b91dd9272cb8707152427e09aa9c729f51d68b7685a68a.json.gz",
+      "sha256": "767e4ff84ac2d64213b91dd9272cb8707152427e09aa9c729f51d68b7685a68a"
+    }
+  },
+  "valid_time_basis": "feature_anchor_plus_horizon"
+}
